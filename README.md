@@ -6,6 +6,8 @@ darken the whole picture.
 **Download:** [`JustBreed_Brightness_Fix.ips`](JustBreed_Brightness_Fix.ips) (14 bytes), or from the
 [Releases](../../releases) page.
 
+![Title screen of the original Japanese ROM: original (left) and with the Brightness Fix (right)](screenshots/comparison.png)
+
 ## What it fixes
 
 At start-up Just Breed writes `$E8` to PPUMASK (`$2001`): background enabled plus all three PPU colour emphasis bits.
